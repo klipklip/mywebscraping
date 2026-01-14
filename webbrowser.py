@@ -7,6 +7,7 @@ url = 'https://xkcd.com/1'
 
 
 
+
 while '#' not in url:
 
     # get URL content
