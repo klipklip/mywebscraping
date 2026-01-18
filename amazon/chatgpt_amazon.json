@@ -1,203 +1,348 @@
-{ "Page2": [
+{
+  "Page1": [
     {
-        "title": "ORICO 12-in-1 USB-C-Dockingstation mit dualem SSD-Enclosure – Unterstützt M.2 NVMe/SATA & 2.5\"/3.5\" SATA-Laufwerke bis 26TB, 10Gbps USB, 4K HDMI@60Hz D35M2-V1",
-        "price": "119,99 €",
-        "rating": "3,8 von 5 Sternen"
+      "title": "Crucial T710 SSD 1TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 14.900 MB/s Lesen, 13.700 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT1000T710SSD8-01",
+      "price": "169,99 €",
+      "rating": "4,5 von 5 Sternen"
     },
     {
-        "title": "ORICO 9-in-1 USB-C Hub mit M.2 NVMe SSD-Gehäuse 10 Gbps, Werkzeugfreie Dockingstation mit Lüfter, Gigabit-Ethernet, 100W PD, SD/TF, Typ C & USB A für Laptop MacBook Mac mini -M2P7",
-        "price": "79,99 €",
-        "rating": "3,7 von 5 Sternen"
+      "title": "Crucial P510 SSD 1TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 11.000 MB/s Lesen, 9.500 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT1000P510SSD8-01",
+      "price": "136,18 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "youyeetoo Nest Disk NAS & Mini PC with Intel N150-4-Bay NVMe up to 16TB, 12GB DDR5 RAM, Dual 2.5GbE/WiFi 6, 3X 4K Output, Pre-Installed OMV for Home/Office (12GB+64GB+1TB,Orange+Dual Fans)",
-        "price": "319,00 €"
+      "title": "WD_BLACK SN850X NVMe SSD 8 TB interne SSD (Gaming Speicher, PCIe Gen4-Technologie, Lesen 7.200 MB/s, Schreiben 6.600 MB/s) Schwarz",
+      "price": "988,98 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "Plyisty M.2 SSD-Repeater mit Universeller Kompatibilität für IT- und Rechenzentren, mit der Möglichkeit Zum Lesen und Schreiben auf Zwei Laufwerken, ABS, Schwarz",
-        "price": "44,60 €"
+      "title": "Intel SSDSC2BB016T401 interner Solid State Drive 16TB schwarz",
+      "price": "989,95 €",
+      "rating": "5,0 von 5 Sternen"
     },
     {
-        "title": "ORICO M.2 NVMe SSD Clone Docking Station, 40Gbps M2 NVMe SSD Cloner Dock, Dual Bay M.2 NVMe SSD Docking Station mit Lüfter, Unterstützt Offline Cloning, Kompatibel mit NVMe SSD 2230/2242/2260/2280",
-        "price": "149,99 €",
-        "rating": "3,8 von 5 Sternen"
+      "title": "Intel SSDPE2ME016T401 interner Solid State Drive 16TB schwarz",
+      "price": "1.489,95 €",
+      "rating": "4,7 von 5 Sternen"
     },
     {
-        "title": "SABRENT NVMe SSD M.2 1TB Gen 5 13,000MB/s Lesen, 9,500MB/s Schreiben Interne SSD PCIe 5 X4 (SB-RKT5-1TB)",
-        "price": "259,99 €",
-        "rating": "4,7 von 5 Sternen"
+      "title": "Crucial P510 SSD 1TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 11.000 MB/s Lesen, 9.500 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT1000P510SSD8-01",
+      "price": "136,18 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "SABRENT NVMe SSD M.2 1TB Gen 5 13,000MB/s Lesen, 9,500MB/s Schreiben Interne SSD PCIe 5 X4 (SB-RKT5-1TB)",
-        "price": "259,99 €",
-        "rating": "4,7 von 5 Sternen"
+      "title": "Crucial P510 SSD 1TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 11.000 MB/s Lesen, 9.500 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT1000P510SSD8-01",
+      "price": "136,18 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "fanxiang Nvme SSD M.2 2280 1TB Interne Festplatte mit Kühlkörper PCIe 4.0, 5000MB/s Lesen, 4500MB/s Schreiben, für Gaming, Videoschnitt, Kompatibel mit Desktop, Spielekonsole (S660)",
-        "price": "139,99 €",
-        "rating": "4,6 von 5 Sternen"
+      "title": "Patriot P320 256GB Interne SSD - NVMe PCIe Gen 3x4 - M.2 2280 - Solid State Drive - P320P256GM28",
+      "price": "59,90 €",
+      "rating": "4,6 von 5 Sternen"
     },
     {
-        "title": "SABRENT 2230 M.2 NVMe Gen 4 1TB, Interne SSD 4750 MB/s Lesen, PCIe 4.0 X4, Internes Solid State Drive, kompatibel mit Steam Deck, Surface pro, PCs, NUCs und Laptops [SB-2130-1TB]",
-        "price": "129,99 €",
-        "rating": "4,3 von 5 Sternen"
+      "title": "Lexar EQ790 2TB Interne SSD mit Kühlkörper, M.2 2280 PCIe Gen4x4 NVMe SSD, 7000 MB/s Lesen, für Intensive Workloads, PS5 & PC Gaming, Leistungsstarkes internes Solid State Laufwerk",
+      "price": "204,99 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "Dogfish M.2 2242 SSD 512 GB NVMe PCIe Gen3 x 4 Internes Solid State Drive, 3D NAND TLC, Gaming SSD, R/W Geschwindigkeit bis zu 2200 MB/s und 1800 MB/s (M.2 2242 PCIe,512GB",
-        "price": "99,00 €",
-        "rating": "4,1 von 5 Sternen"
+      "title": "WD_BLACK SN7100 NVMe SSD 1 TB (High-Performance Gaming-Speicher, bis zu 7.250 MB/s Lesegeschwindigkeit, PCIe Gen4, Energieeffizienz) Für Desktop, Laptop & Handheld-Spielekonsolen",
+      "price": "151,98 €",
+      "rating": "4,7 von 5 Sternen"
     },
     {
-        "title": "Seagate LaCie Mobile Drive 500GB 2,5 Zoll Secure SSD Externe Festplatte STKH500800",
-        "rating": "5,0 von 5 Sternen"
+      "title": "Crucial T710 SSD 1TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 14.900 MB/s Lesen, 13.700 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT1000T710SSD8-01",
+      "price": "169,99 €",
+      "rating": "4,5 von 5 Sternen"
     },
     {
-        "title": "ORICO 8-in-1 USB C Docking Station mit M.2 SSD Gehäuse, USB C Hub mit M.2 NVMe/SATA SSD, 10Gbps, 4K@60Hz HDMI, 100W PD, SD/TF Kartenleser,15cm Kabellänge -OM28P",
-        "price": "35,99 €",
-        "rating": "4,1 von 5 Sternen"
+      "title": "Crucial T705 4TB SSD PCIe Gen5 NVMe M.2, bis zu 14.100MB/s, Microsoft DirectStorage, PCIe 4.0 abwärtskompatibel, Interne Solid State Drive - CT4000T705SSD3",
+      "price": "419,99 €",
+      "rating": "4,4 von 5 Sternen"
     },
     {
-        "title": "XUMIUZIY M.2 NVME/SATA SSD Kloner Dock-1-Button-Offline-Klon NVME/SATA an /, Dual-Bay 20Gbit/s USB-C, Alle M.2-Größen für PC/Mac/Linux (16TB)",
-        "price": "52,98 €"
+      "title": "Crucial P310 SSD 1TB M.2 2280 PCIe Gen4 NVMe, bis 7.100 MB/s, für Laptop, Desktop PC & Handheld Spielekonsolen, Interne Festplatte - CT1000P310SSD801",
+      "price": "124,99 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "ORICO 10-in-1 USB-C Dockingstation mit Dualem M.2 NVMe/SATA SSD-Gehäuse, 10Gbps USB, Dual HDMI 4K@60Hz, 60W PD, RJ45 - Für MacBook Pro/Air (PTM2)",
-        "price": "189,99 €",
-        "rating": "4,4 von 5 Sternen"
+      "title": "Patriot P320 256GB Interne SSD - NVMe PCIe Gen 3x4 - M.2 2280 - Solid State Drive - P320P256GM28",
+      "price": "59,90 €",
+      "rating": "4,6 von 5 Sternen"
     },
     {
-        "title": "GINTOOYUN Dual Slot M.2 Solid State Drive Gehäuse USB-C Dual Slot A&B zu Dual M.2 NVME SSD Gehäuse mit Zwei USB-Datenkabeln für 2230/2242/2260/2280 SSDs (Aluminium Alloy Shell)",
-        "price": "32,40 €",
-        "rating": "2,3 von 5 Sternen"
+      "title": "WD_BLACK SN7100 NVMe SSD 1 TB (High-Performance Gaming-Speicher, bis zu 7.250 MB/s Lesegeschwindigkeit, PCIe Gen4, Energieeffizienz) Für Desktop, Laptop & Handheld-Spielekonsolen",
+      "price": "151,98 €",
+      "rating": "4,7 von 5 Sternen"
     },
     {
-        "title": "Buhdjfnke Multifunktionales M.2-Festplattengehäuse, Unterstützt TF/SD-Karte, NVME/NGFF-Protokoll, Solid-State-Laufwerksgehäuse, Langlebig, Einfache Installation, Einfach zu Bedienen – A",
-        "price": "21,25 €"
+      "title": "WD_BLACK SN770M 2 TB M.2 2230 NVMe SSD, für Handheld-Spielkonsolen und kompatible Laptops mit PCIe Gen 4.0, bis zu 5.150 MB/s, TLC 3D NAND, Ideal für Asus ROG Ally, Steam Deck, Microsoft Surface",
+      "price": "298,00 €",
+      "rating": "4,7 von 5 Sternen"
     },
     {
-        "price": "199,99 €",
-        "rating": "Previous page"
+      "title": "Sabrent NVMe M.2 SSD zu PCIe X16 / X8 / X4 Karte mit Aluminiumkühlkörper(EC-PCIE)",
+      "price": "17,09 €",
+      "rating": "4,6 von 5 Sternen"
     },
     {
-        "title": "Sonnet Fusion SSD M.2 2x4 PCIe Card - PCIe Soundkarte",
-        "price": "207,90 €",
-        "rating": "4,1 von 5 Sternen"
+      "title": "Intel SSDPECME016T401 interner Solid State Drive 16TB schwarz",
+      "price": "1.889,00 €"
     },
     {
-        "title": "ORICO 10-in-1 USB-C Dockingstation mit Dualem M.2 NVMe/SATA SSD-Gehäuse, 10Gbps USB, Dual HDMI 4K@60Hz, 60W PD, RJ45 - Für MacBook Pro/Air (PTM2)",
-        "price": "189,99 €",
-        "rating": "4,4 von 5 Sternen"
+      "title": "ORICO M.2 NVMe SSD Gehäuse USB-C Adapter 10Gbps USB3.2/ USB3.1 Gen2 für PCIe NVMe M-Key/M+B Key SSD, Externe M2 SSD Gehäuse Größe 2230/ 2242/ 2260/ 2280, Untersützt UASP-M2PV",
+      "price": "14,39 €",
+      "rating": "4,4 von 5 Sternen"
     },
     {
-        "title": "MENDUNER Universeller M.2 SSD Cloner Dual Bay 20 Gbit/s | Offline-NVMe--Klonen, kein PC, Alle M.2-Größen Werden Unterstützt, -Stromversorgung, kein Werkzeug, Verbesserte Kühlung, für IT-Profis,",
-        "price": "50,99 €"
+      "title": "16.0TB OWC Accelsior 4M2 PCIe Karte für Mac Pro 2019, Mac Pro 2010-2012",
+      "price": "2.815,58 €",
+      "rating": "4,3 von 5 Sternen"
     },
     {
-        "title": "Bewinner -Hub mit M.2 NVMe SSD-Steckplatz, 2 X USB A 3.- und 1 X USB A .0-Schnittstellen, 1 C 2A-Anschluss, Dock aus Aluminiumlegierung und Ständerunterstützung für M4",
-        "price": "98,32 €"
+      "title": "Crucial P310 SSD 1TB M.2 2280 PCIe Gen4 NVMe, bis 7.100 MB/s, für Laptop, Desktop PC & Handheld Spielekonsolen, Interne Festplatte - CT1000P310SSD801",
+      "price": "124,99 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "ASHATA M.2-Festplatten-Duplikator, 20-Gbit/s-NVMe-Klon-Dockstation, Dual-SSD-Gehäuse, Unterstützt Offline-Klonen UASP und Trim für PCIe Gen4x4 und Serial ATA III",
-        "price": "54,13 €"
+      "title": "Lexar EQ790 2TB Interne SSD mit Kühlkörper, M.2 2280 PCIe Gen4x4 NVMe SSD, 7000 MB/s Lesen, für Intensive Workloads, PS5 & PC Gaming, Leistungsstarkes internes Solid State Laufwerk",
+      "price": "204,99 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "OPPWONG M.2-Festplatten-Duplikator, 20-Gbit/s-NVMe-Klon-Dockstation, Dual-SSD-Gehäuse mit Offline-Klonen UASP und Trim, Ideal für PCIe Gen4x4 und Serial ATA III",
-        "price": "53,29 €"
+      "title": "Crucial P510 SSD 1TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 11.000 MB/s Lesen, 9.500 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT1000P510SSD8-01",
+      "price": "136,18 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "ORICO 5BIG Externe Festplattengehäuse für 2,5/3,5 Zoll SATA HDD/SSD bis zu 5X 22TB , USB3.1 Type-C Festplatten Dockingstation, Unterstützt Daisy-Chain (9958C3)",
-        "price": "289,99 €",
-        "rating": "4,0 von 5 Sternen"
+      "title": "Dual Bay M.2 Nvme SSD Enclosure, 20Gbps External Drive Duplicator with RAID 0/1, JBOD & Clone Function, USB 3.2 Gen2x2 Type-C Dual Bay Enclosure for M.2 NVMe PCIe SSD",
+      "price": "69,99 €",
+      "rating": "5,0 von 5 Sternen"
     },
     {
-        "title": "TIKATARER M.2-Festplatten-Duplikator, Serial-ATA-zu-NVMe-Cloner-Dockstation, Dual-SSD-Gehäuse mit M.2-Duplikator-Cloner-Dual-Bay-Offline--zu-NVMe-Station",
-        "price": "53,34 €"
+      "title": "OWC Express 1M2 tragbares NVMe Thunderbolt (USB-C) SSD-Laufwerk USB4, ultraschnelles externes SSD-Laufwerk mit Aluminium-Kühlkörpergehäuse (nur Gehäuse)",
+      "price": "126,83 €",
+      "rating": "4,6 von 5 Sternen"
     },
     {
-        "title": "Zunate M.2 NVMe SSD Dock, USB C Dock aus Aluminiumlegierung mit USB A 3.2, A .0, M. NVMe Slot, mit C Erweiterungshub, für OS X M4, für OS X M4 Pro",
-        "price": "98,31 €"
+      "title": "ACASIS 40Gbps Mac mini M4 Dock mit Dual-Bay NVMe SSD-Gehäuse, 11-1 Workstation für Mac mini M4 und M4 Pro, Docking Station mit DP 4K60Hz, 3XUSB-A10G, PD 30W, Unterstützt Dual SSD",
+      "price": "161,49 €",
+      "rating": "4,1 von 5 Sternen"
     },
     {
-        "title": "Asixxsix M4 Dock, Aluminiumhalterung für M.2 NVMe SSD-Gehäuse für M4 und Pro Hub mit 10 Gbit/s USB-A, USB 2.0, 3., Speicherkartensteckplatz 4.0, 2A -Schnittstelle",
-        "price": "107,41 €"
+      "title": "SATECHI USB4 NVMe SSD Pro Gehäuse, 40 Gbit/s Aluminium- und Polycarbonat-Design, bis zu 16 TB, UASP SSD Trim, für 2280/2260/2242/2230 mm Laufwerke (SSD Nicht enthalten)",
+      "price": "119,99 €",
+      "rating": "4,3 von 5 Sternen"
     },
     {
-        "title": "OSCOO PCIe 5.0x4 2280 NVMe M.2 SSD 2TB bis zu 14000 MB/s Lesegeschwindigkeit, 13000 MB/s Schreiben, Gen5 Interne Festplatte NVMe 3D TLC NAND Auch AI, Spiele, PC, laptops Werden eingesetzt",
-        "price": "277,10 €",
-        "rating": "4,7 von 5 Sternen"
+      "title": "DollaTek M.2 SSD NVMe zu PCIe Adapter mit Aluminium-Kühlkörper-Thermopad für SSDs bis zu 16 TB",
+      "price": "8,99 €"
     },
     {
-        "title": "SATECHI USB4 NVMe SSD Pro Gehäuse, 40 Gbit/s Aluminium- und Polycarbonat-Design, bis zu 16 TB, UASP SSD Trim, für 2280/2260/2242/2230 mm Laufwerke (SSD Nicht enthalten)",
-        "price": "119,99 €",
-        "rating": "4,3 von 5 Sternen"
+      "title": "SanDisk PROFESSIONAL G-DRIVE 22 TB Desktop-Festplatte (280 MB/s Lese- und Schreibgeschwindigkeit; USB-C auf USB-C-Kabel; Kurzanleitung; Netzteil und Kabel; 3 Jahre Garantie)",
+      "price": "574,00 €",
+      "rating": "3,8 von 5 Sternen"
     },
     {
-        "price": "156,99 €",
-        "rating": "Previous page"
+      "title": "TERRAMASTER D1 SSD Plus 40Gbps M.2 NVMe SSD Gehäuse - Aluminium M.2 Gehäuse USB Typ-C, Kompatibel mit USB 4/3.2/3.1/3.0/2.0, Thunderbolt 5/4/3, Mobile App für Datensicherung inklusive (Diskless)",
+      "price": "83,99 €",
+      "rating": "4,0 von 5 Sternen"
     }
-],"Page3": [
+  ],
+  "Page2": [
     {
-        "title": "OSCOO PCIe 5.0x4 2280 NVMe M.2 SSD 2TB bis zu 14000 MB/s Lesegeschwindigkeit, 13000 MB/s Schreiben, Gen5 Interne Festplatte NVMe 3D TLC NAND Auch AI, Spiele, PC, laptops Werden eingesetzt",
-        "price": "277,10 €",
-        "rating": "4,7 von 5 Sternen"
+      "title": "Crucial P510 SSD 1TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 11.000 MB/s Lesen, 9.500 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT1000P510SSD8-01",
+      "price": "136,18 €",
+      "rating": "4,8 von 5 Sternen"
     },
     {
-        "title": "Ediloca EN1400 PRO NVMe M.2 SSD 4TB, PCIe 5.0, 14,000 MB/s Read, 1,2500 MB/s Write,2800TBW (Written terabytes), Internal SSD for Gaming, Video Editing and AI",
-        "price": "429,99 €",
-        "rating": "4,7 von 5 Sternen"
+      "title": "Seagate IronWolf Pro 24TB, NAS Interne Festplatte HDD, 3.5 Zoll, 7200 U/Min, CMR, 256 MB Cache, SATA 6 GB/S, inkl. Data Rescue Service (ST24000NTZ02)",
+      "price": "589,99 €",
+      "rating": "4,5 von 5 Sternen"
     },
     {
-        "title": "Fabater Dock und Ständer, Dock- und Ständer-Unterstützung für M4 M4 Pro Computer, USB-A-USB-C-Erweiterungs-Hub mit NVMe-SSD-Gehäuse und Speicherkarten-4.0-Steckplatz",
-        "price": "95,59 €"
+      "title": "QNAP TS-435XeU-4G Rackmount-NAS mit 4 Einschüben 2,5GbE/10GbE-Konnektivität, M.2 NVMe SSD-Caching Bundle mit 4x4TB Seagate IronWolf HD",
+      "price": "1.439,00 €"
     },
     {
-        "title": "ChenYang M.2 NVME zu PCIe 3.0/4.0 X16 ＆ SATA/MSATA SSD zu SATA 3 in 1 Combo SSD Upgrade Erweiterungskartenadapter",
-        "price": "20,99 €",
-        "rating": "3,8 von 5 Sternen"
+      "title": "NEWQ Dual-Bay-SSD-Gehäuse für M.2 2280 mit Klonmodus & RAID 0/1 & JBOD, 20 Gbit/s, kompatibel mit PCIe NVMe – Offline-Duplikator für Festplatten",
+      "price": "109,99 €"
     },
     {
-        "title": "Dilwe Adapterkarte 4 Port M.2 NVMe SSD Auf PCIE X16 M Key,Festplattenkonverter-Lesegerät Erweiterungskarte,PCIE Auf NVME 4 Schächte,M.2 M Key SSD Auf PCIEx16 Adapterkarte Signal Erweiterungskarte",
-        "price": "22,61 €",
-        "rating": "4,1 von 5 Sternen"
+      "title": "DOCKCASE Smart Pocket NVMe M2 SSD Gehäuse - 3S Stromausfallschutz, SSD Gehäuse Echtzeit-SSD-Gesundheitserkennung, USB-C 3.2 Gen 2 10Gbps, Unterstützt 2230 M.2 NVMe/PCle SSD (Mattschwarz)",
+      "price": "47,49 €",
+      "rating": "4,5 von 5 Sternen"
     },
     {
-        "title": "Sabrent NVMe M.2 SSD zu PCIe X16 / X8 / X4 Karte mit Aluminiumkühlkörper(EC-PCIE)",
-        "price": "17,09 €",
-        "rating": "4,6 von 5 Sternen"
+      "title": "GRAUGEAR USB 4.0 M2 NVMe Aluminiumgehäuse 40Gbps mit Lüfter-Kühlung für PCIe 4.0X SSD Thunderbolt 4 kompatibel ASM2464PD Chip, UASP Trim Unterstützung",
+      "price": "89,90 €",
+      "rating": "3,8 von 5 Sternen"
     },
     {
-        "title": "SABRENT NVMe SSD M.2 1TB Gen 5 13,000MB/s Lesen, 9,500MB/s Schreiben Interne SSD PCIe 5 X4 (SB-RKT5-1TB)",
-        "price": "259,99 €",
-        "rating": "4,7 von 5 Sternen"
+      "title": "Crucial T710 SSD 1TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 14.900 MB/s Lesen, 13.700 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT1000T710SSD8-01",
+      "price": "169,99 €",
+      "rating": "4,5 von 5 Sternen"
     },
     {
-        "title": "SABRENT NVMe SSD M.2 1TB Gen 5 13,000MB/s Lesen, 9,500MB/s Schreiben Interne SSD PCIe 5 X4 (SB-RKT5-1TB)",
-        "price": "259,99 €",
-        "rating": "4,7 von 5 Sternen"
+      "title": "Reagle Adapter M.2 SSD Dual PCIe x4/x8/x16 SSD-Adapter, 64Gbps 2in1 NVME SATA, Unterstützt die Laufwerksgrößen 2230/2242 / 2260/2280 / 22110",
+      "price": "14,99 €"
     },
     {
-        "title": "fanxiang Nvme SSD M.2 2280 1TB Interne Festplatte mit Kühlkörper PCIe 4.0, 5000MB/s Lesen, 4500MB/s Schreiben, für Gaming, Videoschnitt, Kompatibel mit Desktop, Spielekonsole (S660)",
-        "price": "139,99 €",
-        "rating": "4,6 von 5 Sternen"
+      "title": "chenyang M.2 NVME/NGFF SATA SSD auf U.2 SFF-8639 2 in 1 Kombi Festplattenkonverteradapter (NVME auf SATA funktioniert Nicht)",
+      "price": "19,99 €",
+      "rating": "3,5 von 5 Sternen"
     },
     {
-        "title": "SABRENT 2230 M.2 NVMe Gen 4 1TB, Interne SSD 4750 MB/s Lesen, PCIe 4.0 X4, Internes Solid State Drive, kompatibel mit Steam Deck, Surface pro, PCs, NUCs und Laptops [SB-2130-1TB]",
-        "price": "129,99 €",
-        "rating": "4,3 von 5 Sternen"
+      "title": "ORICO M.2 NVMe SSD Clone Docking Station, 40Gbps M2 NVMe SSD Cloner Dock, Dual Bay M.2 NVMe SSD Docking Station mit Lüfter, Unterstützt Offline Cloning, Kompatibel mit NVMe SSD 2230/2242/2260/2280",
+      "price": "91,19 €",
+      "rating": "3,8 von 5 Sternen"
     },
     {
-        "title": "Dogfish M.2 2242 SSD 512 GB NVMe PCIe Gen3 x 4 Internes Solid State Drive, 3D NAND TLC, Gaming SSD, R/W Geschwindigkeit bis zu 2200 MB/s und 1800 MB/s (M.2 2242 PCIe,512GB",
-        "price": "99,00 €",
-        "rating": "4,1 von 5 Sternen"
+      "title": "youyeetoo Nest Disk NAS & Mini PC with Intel N150-4-Bay NVMe up to 16TB, 12GB DDR5 RAM, Dual 2.5GbE/WiFi 6, 3X 4K Output, Pre-Installed OMV for Home/Office (12GB+64GB+1TB,Orange)",
+      "price": "309,00 €"
     },
     {
-        "title": "ICY BOX SSD M.2 NVMe Gehäuse, USB 3.1 (Gen2, 10 Gbit/s), Kühlsystem, USB-C, USB-A, PCIe M-Key, Aluminium, grau",
-        "price": "21,66 €",
-        "rating": "4,5 von 5 Sternen"
+      "title": "GINTOOYUN Dual Slot M.2 Solid State Drive Gehäuse USB-C Dual Slot A&B zu Dual M.2 NVME SSD Gehäuse mit Zwei USB-Datenkabeln für 2230/2242/2260/2280 SSDs (Aluminium Alloy Shell)",
+      "price": "32,40 €",
+      "rating": "2,3 von 5 Sternen"
     },
     {
-        "title": "ORICO 80Gbps M.2 NVMe SSD Gehäuse, leises lüfterloses Kühlsystem, Kompatibel mit Thunderbolt 5/4/3/USB 4, unterstützt M2 NVMe M-Key 2280 SSD X50",
-        "price": "207,99 €",
-        "rating": "4,3 von 5 Sternen"
+      "title": "SABRENT PCIe 3.0 x4 m.2 Adapter Karte mit 10GbE, 3× NVMe SSD Slots, Aluminium-Kühlkörper, unterstützt 2230/2242/2260/2280, Keine Bifurkation, kompatibel mit NAS/Server/PC (EC-PM2L)",
+      "price": "303,99 €",
+      "rating": "4,6 von 5 Sternen"
+    },
+    {
+      "title": "Reagle Dual M.2 NVMe SATA Dockingstation, USB-C 3.2 Gen2 10 Gbit/s, 2× M.2 SSD gleichzeitig, 16TB Support, Aluminiumgehäuse, M Key & B+M Key, Plug & Play, inkl. USB-A/USB-C Kabel",
+      "price": "62,99 €"
+    },
+    {
+      "title": "Lexar NM790 8TB SSD, PCIe Gen4x4 M.2 2280 NVMe 1.4 SSD, Bis zu 7 400MB/s Lesen, 6 500MB/s Schreiben, Interne Solid-State-Laufwerk für PS5, PC, Laptop und Gamer",
+      "rating": "4,6 von 5 Sternen"
+    },
+    {
+      "title": "SABRENT M.2 NVMe SSD 8TB Gen 4, Internes Solid State 7100 MB/s Lesen, PCIe 4.0 Festplatte für Gamer, kompatibel mit PS5 Konsole, PCs, Laptops und Desktops (SB-RKT4P-8TB)",
+      "rating": "4,7 von 5 Sternen"
+    },
+    {
+      "title": "BIWIN M350 PCIe 4.0 NVMe M.2 SSD 2TB - Bis zu 6000MB/s - Gen4x4 Interne Solid State Drive - Kompatibel mit Desktops/Laptop/Mini-PC",
+      "rating": "4,6 von 5 Sternen"
+    },
+    {
+      "title": "Patriot P320 256GB Interne SSD - NVMe PCIe Gen 3x4 - M.2 2280 - Solid State Drive - P320P256GM28",
+      "price": "59,90 €",
+      "rating": "4,6 von 5 Sternen"
+    },
+    {
+      "title": "PHIXERO PM7450 4 TB NVMe-SSD, PCIe Gen4x4, M.2 2280 interne Gaming-SSD, bis 7450 MB/s, Graphen-Wärmeableitung, QLC, Für Laptop, Desktop und PS5.",
+      "rating": "4,6 von 5 Sternen"
+    },
+    {
+      "title": "Crucial T500 SSD 4TB PCIe Gen4 NVMe M.2 Interne Festplatte, bis 7000 MB/s, TLC NAND, kompatibel mit Laptop und Desktop, Microsoft DirectStorage - CT4000T500SSD3",
+      "rating": "4,7 von 5 Sternen"
+    },
+    {
+      "title": "Crucial T700 2TB SSD PCIe Gen5 NVMe M.2 Interne SSD mit Premium-Kühlkörper, bis zu 12.400MB/s, Microsoft DirectStorage, PCIe 4.0 abwärtskompatibel, Solid State Drive - CT2000T700SSD5",
+      "rating": "4,4 von 5 Sternen"
+    },
+    {
+      "title": "WD_BLACK SN7100 NVMe SSD 1 TB (High-Performance Gaming-Speicher, bis zu 7.250 MB/s Lesegeschwindigkeit, PCIe Gen4, Energieeffizienz) Für Desktop, Laptop & Handheld-Spielekonsolen",
+      "price": "151,98 €",
+      "rating": "4,7 von 5 Sternen"
+    },
+    {
+      "title": "40Gbps M.2 NVMe SSD Gehäuse mit Lüfter, ANYOYO NVMe Gehäuse kompatibel für Thunderbolt 5/4/3 M.2 SSD Gehäuse für PCIe 2280 M-Key (B+M Key), USB C Aluminium SSD Gehäuse kompatibel für USB 4/3.2/3.1",
+      "price": "90,24 €",
+      "rating": "4,5 von 5 Sternen"
     }
-]}
+  ],
+  "Page3": [
+    {
+      "title": "Crucial P510 SSD 2TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 10.000 MB/s Lesen, 8.700 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT2000P510SSD8-01",
+      "price": "239,99 €",
+      "rating": "4,8 von 5 Sternen"
+    },
+    {
+      "title": "fanxiang M.2 SSD 1TB Interne NVMe SSD Festplatte PCIe 3.0, 3500MB/s Lesen, 3000MB/s Schreiben, SSD M.2 2280 mit SLC Cache, Kompatibel mit Laptop, Notebook und Desktop (S500Pro)",
+      "price": "144,99 €",
+      "rating": "4,6 von 5 Sternen"
+    },
+    {
+      "title": "Tangxi M.2 SSD-Duplikator, 20 Gbit/s Dual Bay NVMe SATA Cloner mit Offline-Klonen und USB-C-Stromversorgung, für PCIe Gen4x4 M.2 NVMe SATA SSDs Bis zu 16 TB",
+      "price": "52,92 €"
+    },
+    {
+      "title": "Seagate LaCie Mobile Drive 500GB 2,5 Zoll Secure SSD Externe Festplatte STKH500800",
+      "rating": "5,0 von 5 Sternen"
+    },
+    {
+      "title": "Sxhlseller Universelle Kompatibilität M.2 SSD NVME Kloner Dock Geeignete Station für USB Tee Teams 16TB Cely",
+      "price": "52,89 €"
+    },
+    {
+      "title": "Plyisty M.2 SSD-Repeater mit Universeller Kompatibilität für IT- und Rechenzentren, mit der Möglichkeit Zum Lesen und Schreiben auf Zwei Laufwerken, ABS, Schwarz",
+      "price": "44,60 €"
+    },
+    {
+      "title": "Crucial T710 SSD 2TB M.2 NVMe PCIe 5.0 x4 Gen5, bis zu 14.500 MB/s Lesen, 13.800 MB/s Schreiben, für Laptop und Desktop PC, TLC NAND, Interne Festplatte - CT2000T710SSD8-01",
+      "price": "269,99 €",
+      "rating": "4,5 von 5 Sternen"
+    },
+    {
+      "title": "MENDUNER Universeller M.2 SSD Cloner Dual Bay 20 Gbit/s | Offline-NVMe--Klonen, kein PC, Alle M.2-Größen Werden Unterstützt, -Stromversorgung, kein Werkzeug, Verbesserte Kühlung, für IT-Profis,",
+      "price": "53,26 €"
+    },
+    {
+      "title": "TIKATARER M.2-Festplatten-Duplikator, Serial-ATA-zu-NVMe-Cloner-Dockstation, Dual-SSD-Gehäuse mit M.2-Duplikator-Cloner-Dual-Bay-Offline--zu-NVMe-Station",
+      "price": "53,34 €"
+    },
+    {
+      "title": "ASHATA M.2-Festplatten-Duplikator, 20-Gbit/s-NVMe-Klon-Dockstation, Dual-SSD-Gehäuse, Unterstützt Offline-Klonen UASP und Trim für PCIe Gen4x4 und Serial ATA III",
+      "price": "54,13 €"
+    },
+    {
+      "title": "Fabater Dock und Ständer, Dock- und Ständer-Unterstützung für M4 M4 Pro Computer, USB-A-USB-C-Erweiterungs-Hub mit NVMe-SSD-Gehäuse und Speicherkarten-4.0-Steckplatz",
+      "price": "95,59 €"
+    },
+    {
+      "title": "Buhdjfnke Multifunktionales M.2-Festplattengehäuse, Unterstützt TF/SD-Karte, NVME/NGFF-Protokoll, Solid-State-Laufwerksgehäuse, Langlebig, Einfache Installation, Einfach zu Bedienen – A",
+      "price": "21,25 €"
+    },
+    {
+      "title": "Crucial P310 SSD 1TB M.2 2280 PCIe Gen4 NVMe, bis 7.100 MB/s, für Laptop, Desktop PC & Handheld Spielekonsolen, Interne Festplatte - CT1000P310SSD801",
+      "price": "124,99 €",
+      "rating": "4,8 von 5 Sternen"
+    },
+    {
+      "title": "QNAP TS-435XeU-4G Rackmount-NAS 4 Bay Unterstüzt 2,5GbE/10GbE und M.2 NVMe SSD-Caching, Bundle mit 4x4TB WD Red Plus HDs",
+      "rating": "5,0 von 5 Sternen"
+    },
+    {
+      "title": "youyeetoo Nest Disk NAS & Mini PC with Intel N150-4-Bay NVMe up to 16TB, 12GB DDR5 RAM, Dual 2.5GbE/WiFi 6, 3X 4K Output, Pre-Installed OMV for Home/Office (12GB+64GB+512GB,Orange)",
+      "price": "269,00 €"
+    },
+    {
+      "title": "XUMIUZIY M.2 NVME/SATA SSD Kloner Dock-1-Button-Offline-Klon NVME/SATA an /, Dual-Bay 20Gbit/s USB-C, Alle M.2-Größen für PC/Mac/Linux (16TB)",
+      "price": "52,98 €"
+    },
+    {
+      "title": "Sonnet Fusion SSD M.2 2x4 PCIe Card - PCIe Soundkarte",
+      "price": "205,90 €",
+      "rating": "4,1 von 5 Sternen"
+    },
+    {
+      "title": "WD_BLACK SN7100 NVMe SSD 2 TB (High-Performance Gaming-Speicher, bis zu 7.250 MB/s Lesegeschwindigkeit, PCIe Gen4, Energieeffizienz) Für Desktop, Laptop & Handheld-Spielekonsolen",
+      "price": "238,88 €",
+      "rating": "4,7 von 5 Sternen"
+    },
+    {
+      "title": "DOCKCASE Explorer Edition Smart M2 SSD Gehäuse - 10s Stromausfallschutz, NVMe Gehäuse, SSD-Gesundheitserkennung, Zwei Type-C-Anschlüsse USB-C 3.2 Gen 2 (10Gbps) für NVMe SSDs bis zu 4TB Schwarz",
+      "price": "57,46 €",
+      "rating": "4,5 von 5 Sternen"
+    },
+    {
+      "title": "40Gbps M.2 NVMe SSD Gehäuse mit Lüfter, ANYOYO NVMe Gehäuse kompatibel für Thunderbolt 5/4/3 M.2 SSD Gehäuse für PCIe 2280 M-Key (B+M Key), USB C Aluminium SSD Gehäuse kompatibel für USB 4/3.2/3.1",
+      "price": "90,24 €",
+      "rating": "4,5 von 5 Sternen"
+    }
+  ]
+}
